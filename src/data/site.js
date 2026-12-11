@@ -25,7 +25,7 @@ export const SERVICES = [
   { name: "Hair Cut + Beard", price: 120, note: "Our most booked combination" },
   { name: "Clean Shave", price: 50, note: "Hot towel, smooth finish" },
   { name: "Face Massage", price: 160, note: "Relaxing massage with premium cream" },
-  { name: "Facial", price: 380+, note: "Deep clean, glow and refresh" },
+  { name: "Facial", price: 380 to 1500, note: "Deep clean, glow and refresh" },
   { name: "De-Tan Sun Care", price: 220, note: "Removes tan, brightens skin" },
   { name: "Hair Colour", price: 90, note: "Black or fashion shades" },
 ];
