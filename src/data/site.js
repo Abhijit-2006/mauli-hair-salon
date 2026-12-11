@@ -20,14 +20,14 @@ export const SALON = {
 
 // Prices in ₹ – update to your real rate card.
 export const SERVICES = [
-  { name: "Hair Cutting", price: 150, note: "Scissor or clipper, styled and finished" },
-  { name: "Beard Setting", price: 100, note: "Shaped, trimmed and lined up" },
-  { name: "Hair Cut + Beard", price: 230, note: "Our most booked combination" },
-  { name: "Clean Shave", price: 80, note: "Hot towel, smooth finish" },
-  { name: "Face Massage", price: 200, note: "Relaxing massage with premium cream" },
-  { name: "Facial", price: 400, note: "Deep clean, glow and refresh" },
-  { name: "De-Tan Sun Care", price: 350, note: "Removes tan, brightens skin" },
-  { name: "Hair Colour", price: 300, note: "Black or fashion shades" },
+  { name: "Hair Cutting", price: 70, note: "Scissor or clipper, styled and finished" },
+  { name: "Beard Setting", price: 50, note: "Shaped, trimmed and lined up" },
+  { name: "Hair Cut + Beard", price: 120, note: "Our most booked combination" },
+  { name: "Clean Shave", price: 50, note: "Hot towel, smooth finish" },
+  { name: "Face Massage", price: 160, note: "Relaxing massage with premium cream" },
+  { name: "Facial", price: 380+, note: "Deep clean, glow and refresh" },
+  { name: "De-Tan Sun Care", price: 220, note: "Removes tan, brightens skin" },
+  { name: "Hair Colour", price: 90, note: "Black or fashion shades" },
 ];
 
 export const GALLERY = [
